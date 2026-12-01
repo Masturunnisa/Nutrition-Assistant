@@ -36,3 +36,4 @@ The Nutrition Assistant backend application follows the **Model-View-Controller 
 * **Reusability:** Logic in controllers and models can be reused across multiple parts of the application.
 * **Testing:** Each layer can be tested independently, especially the controllers and models.
 * **Collaboration-Friendly:** Multiple developers can work simultaneously on different layers without conflict."# Nutrition-Assistant" 
+"# Nutrition-Assistant" 
